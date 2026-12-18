@@ -1,6 +1,6 @@
 # Texas Employee Salary Prediction
 
-**[Explore the notebook](Texas_Employee_Salary_Prediction.ipynb)** · [Model comparison](#model-comparison) · [Run locally](#run-locally)
+**[Explore the notebook](Texas_Employee_Salary_Prediction.ipynb)** · [Model comparison](#model-comparison) 
 
 I built this project to learn how to estimate annual salaries from job details and how to tell when a model's overall score hides a problem. I used **149,481 employment records across 113 Texas state agencies** to explore pay differences and compare five regression algorithms.
 
